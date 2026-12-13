@@ -19,7 +19,7 @@ export default function Confidentialite() {
 
         <div className="bg-white rounded-lg shadow-sm p-8 space-y-8">
           <p className="text-gray-600 leading-relaxed">
-            Dernière mise à jour : Décembre 2025
+            Dernière mise à jour : Décembre 2026
           </p>
 
           <section>
@@ -265,6 +265,29 @@ export default function Confidentialite() {
               <li><strong>Droit à la portabilité</strong> : récupérer vos données dans un format standard</li>
               <li><strong>Droit d&apos;opposition</strong> : vous opposer à certains traitements</li>
               <li><strong>Droit de limitation</strong> : limiter le traitement de vos données</li>
+            </ul>
+            <h3 className="text-lg font-semibold text-gray-900 mt-6 mb-2">Fermer, mettre en pause ou rouvrir un compte</h3>
+            <ul className="list-disc list-inside text-gray-600 space-y-2 ml-4">
+              <li>
+                <strong>Fermer votre compte</strong> : depuis vos paramètres (« Fermer mon compte »). L&apos;accès est
+                coupé, vos données personnelles sont effacées et votre adresse e-mail est libérée. Si votre registre
+                phytosanitaire contient des opérations, il est archivé à part, avec le nom et le SIRET de
+                l&apos;exploitation, et il vous est envoyé en Excel et en PDF : conservez-le, la réglementation vous
+                impose de le garder 5 ans.
+              </li>
+              <li>
+                <strong>Revenir après une fermeture</strong> : vous pouvez créer un nouveau compte avec la même adresse
+                e-mail et le même SIRET. L&apos;ancien registre reste archivé à part.
+              </li>
+              <li>
+                <strong>Compte mis en pause</strong> (technicien ou responsable d&apos;organisme) : l&apos;adresse et
+                l&apos;historique sont conservés ; le compte peut être réactivé par un lien envoyé à son adresse, utilisable
+                une seule fois et pour une durée limitée.
+              </li>
+              <li>
+                <strong>Inscription avec une adresse déjà utilisée</strong> : nous ne disons jamais à l&apos;écran
+                qu&apos;un compte existe ; un e-mail est envoyé à cette adresse.
+              </li>
             </ul>
             <p className="text-gray-600 leading-relaxed mt-4">
               Pour exercer ces droits, contactez-nous à : <a href={supportMailto()} className="text-agri-green hover:underline">{PUBLIC_SUPPORT_EMAIL}</a>
